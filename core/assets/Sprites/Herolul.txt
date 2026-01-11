@@ -1,0 +1,89 @@
+Herolul.png
+size: 63, 108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Avant
+  rotate: false
+  xy: 0, 0
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Avant1
+  rotate: false
+  xy: 21, 0
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Avant2
+  rotate: false
+  xy: 42, 0
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Dos
+  rotate: false
+  xy: 0, 27
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Dos1
+  rotate: false
+  xy: 21, 27
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Dos2
+  rotate: false
+  xy: 42, 27
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Droite
+  rotate: false
+  xy: 0, 54
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Droite1
+  rotate: false
+  xy: 21, 54
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Droite2
+  rotate: false
+  xy: 42, 54
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Gauche
+  rotate: false
+  xy: 0, 81
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Gauche1
+  rotate: false
+  xy: 21, 81
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+Gauche2
+  rotate: false
+  xy: 42, 81
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1

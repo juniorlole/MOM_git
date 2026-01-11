@@ -1,0 +1,33 @@
+HeroFin.png
+size: 120, 53
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Avan
+  rotate: false
+  xy: 63, 0
+  size: 57, 27
+  orig: 57, 27
+  offset: 0, 0
+  index: -1
+Do
+  rotate: false
+  xy: 0, 26
+  size: 57, 27
+  orig: 57, 27
+  offset: 0, 0
+  index: -1
+Droit
+  rotate: false
+  xy: 0, 0
+  size: 63, 26
+  orig: 63, 26
+  offset: 0, 0
+  index: -1
+Gauch
+  rotate: false
+  xy: 57, 27
+  size: 62, 26
+  orig: 62, 26
+  offset: 0, 0
+  index: -1
